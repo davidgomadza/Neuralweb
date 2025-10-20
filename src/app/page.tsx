@@ -1,3 +1,9 @@
+import NeuralWebLayout from '@/components/neural-web/layout';
+
 export default function Home() {
-  return <></>;
+  return (
+    <main className="min-h-screen">
+      <NeuralWebLayout />
+    </main>
+  );
 }
